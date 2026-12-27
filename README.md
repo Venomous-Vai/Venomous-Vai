@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hi, I'm Vaibhav
 
-<!--
-**Venomous-Vai/Venomous-Vai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an MSc Corporate Finance student at University College Cork, finishing in September 2027. I have over four years of experience in data analytics and sales operations.
 
-Here are some ideas to get you started:
+**Looking for:** 2027 graduate roles and internships in Corporate Finance, FP&A and forecasting in Ireland.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+
+* **Ryanair Holdings:** forecast versus actual analysis, Q1 FY23 to Q2 FY27 (Python, Tableau)
+* **Valero Energy:** WACC analysis at 31 December 2025 (Excel)
+* **EUR/USD:** exchange rate trends from 2011 to present
+
+**Currently learning:** Python for financial analysis
+
+**Next project:** comparing revenue forecasting methods
