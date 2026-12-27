@@ -6,13 +6,12 @@ I am an MSc Corporate Finance student at University College Cork, finishing in S
 
 ### Projects
 
-* **Ryanair Holdings:** forecast versus actual analysis, Q1 FY23 to Q2 FY27 (Python, Tableau)
+* **Ryanair Holdings:** forecast versus actual analysis, Q1 FY23 to Q2 FY27 (Python, SQL, Tableau)
+* **Accenture:** comparison of five revenue forecasting methods (Python, Tableau), [dashboard](https://public.tableau.com/app/profile/vaibhav.joshi1225/viz/AccentureRevenueForecastingComparison/Accenturerevenueforecastingcomparison)
 * **Valero Energy:** DCF valuation, ratios and scenarios, FY2021 to FY2025 (Python)
 * **Valero Energy:** WACC analysis at 31 December 2025 (Excel)
 * **EUR/USD:** exchange rate trends from 2011 to present
+* **Infrastructure portfolio:** strategy, allocation and risk for listed real assets (Excel)
 * **Cholamandalam:** credit risk analysis
-* **Infrastructure portfolio**
 
 **Currently learning:** Python for financial analysis
-
-**Next project:** comparing revenue forecasting methods
