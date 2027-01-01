@@ -16,7 +16,7 @@ Five forecasting methods tested on 37 quarters of revenue. A simple method did a
 
 ### Other work
 
-These are private because they use licensed data or are university coursework. I am happy to talk through them.
+These are private for now, as some use licensed data or are university coursework. I am happy to talk through them.
 
 * **Valero Energy, WACC:** 6.64% at 31 December 2025, using nine bond yields and CAPM (Excel)
 * **Valero Energy, DCF:** three scenarios, with a base case enterprise value of USD 54.1bn (Python)
